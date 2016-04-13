@@ -9,4 +9,7 @@ Run the application `./parity-arm`
 
 To view the available options, type `./parity-arm --help`
 
+Additional info available [here](https://github.com/ethcore/parity/wiki/Quick-start)
+
+
 
