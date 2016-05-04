@@ -24,4 +24,4 @@ At the moment you can build **parity** with **Docker**. Follow the instructions 
 
 `docker rm parity-arm` 
 
-Copy `parity-arm` file to your device
+5. Copy `parity-arm` file to your device
