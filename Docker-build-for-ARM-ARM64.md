@@ -6,22 +6,17 @@ At the moment you can build **parity** with **Docker**. Follow the instructions 
 
 3. Navigate to the directory `cd parity-snappy`
 
-4. Build. Default build is **arm-unknown-linux-gnueabihf**. if you need **aarch64-unknown-linux-gnu** it must first carry out `git checkout aarch64`
+4. Build:
+  NOTE: Default build is 32-bit (**arm-unknown-linux-gnueabihf**). If you need 64-bit (**aarch64-unknown-linux-gnu**) you must first run `git checkout aarch64`.
 
-`docker build -t ethcore:parity-arm .`
-
-`docker run -d --name parity-arm ethcore:parity-arm`
-
-`docker start parity-arm`
-
-`docker ps`
-
-`docker cp parity-arm:/build/parity/target/arm-unknown-linux-gnueabihf/release/parity parity-arm` 
-
-> Replace `arm-unknown-linux-gnueabihf` to `aarch64-unknown-linux-gnu` for arm64
-
-`docker stop parity-arm`
-
-`docker rm parity-arm` 
+```
+docker build -t ethcore:parity-arm .
+docker run -d --name parity-arm ethcore:parity-arm
+docker start parity-arm
+docker ps
+docker cp parity-arm:/build/parity/target/arm-unknown-linux-gnueabihf/release/parity parity-arm
+# ^^^ Replace `arm-unknown-linux-gnueabihf` with `aarch64-unknown-linux-gnu` for 64-bit.
+docker stop parity-arm
+docker rm parity-arm
 
 5. Copy `parity-arm` file to your device
