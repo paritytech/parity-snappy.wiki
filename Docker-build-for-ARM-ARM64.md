@@ -4,9 +4,9 @@ At the moment you can build **parity** with **Docker**. Follow the instructions 
 
 2. Clone this repository:
 
-```
-git clone https://github.com/ethcore/parity-snappy.git
-```
+   ```
+   git clone https://github.com/ethcore/parity-snappy.git
+   ```
 
 3. Navigate to the directory:
 
